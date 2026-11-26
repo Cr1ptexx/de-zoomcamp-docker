@@ -218,3 +218,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- de-zoomcamp specific ----
+# Postgres data (bind mount / local volume folder) - can be GBs, never commit
+ny_taxi_postgres_data/
+
+# Raw datasets downloaded during ingestion
+*.csv
+*.csv.gz
+*.parquet
