@@ -1,6 +1,6 @@
 # Module 1 Project — Dockerized Taxi Ingestion Pipeline
 
-โปรเจกต์เล็กๆ ของผมสำหรับ module 1: เอาสิ่งที่ทำใน notebook มาทำเป็น pipeline ที่สั่งคำสั่งเดียวแล้วรันได้ทั้งระบบ
+โปรเจกต์เล็กๆ สำหรับ module 1: นำสิ่งที่ทำใน notebook มาทำเป็น pipeline ที่สั่งคำสั่งเดียวแล้วรันได้ทั้งระบบ
 
 ```
 docker compose up -d        → เปิด Postgres + pgAdmin
@@ -27,7 +27,7 @@ module1-project/
 - [ ] **Dockerfile** — COPY `pyproject.toml` + `uv.lock` ก่อนโค้ด เพื่อใช้ layer cache
 - [ ] **docker-compose** — postgres, pgadmin, ingest อยู่ network เดียวกัน คุยกันผ่านชื่อ service แทน `localhost` และเก็บข้อมูลใน volume
 - [ ] **ข้อมูลเพิ่มเติม** — นอกจาก yellow taxi ลองเพิ่ม green taxi หรือ taxi zone lookup
-- [ ] **SQL analysis** — เขียน `sql/queries.sql` ตอบคำถามที่ผมอยากรู้ และจดคำตอบไว้ด้านล่าง
+- [ ] **SQL analysis** — เขียน `sql/queries.sql` ตอบคำถามจากข้อมูล และจดคำตอบไว้ด้านล่าง
 
 ## คำถามที่อยากรู้จากข้อมูล
 
